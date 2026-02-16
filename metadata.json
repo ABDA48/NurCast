@@ -1,0 +1,7 @@
+{
+  "name": "NurCast: Islamic Podcast Generator",
+  "description": "Transform Islamic documents and PDFs into engaging podcasts with perfect pronunciation and scholarly tone using AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
